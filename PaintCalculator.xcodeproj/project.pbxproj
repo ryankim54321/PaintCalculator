@@ -1,0 +1,438 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 63;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		043FD398356B11F2B2A19F08 /* PaintCalculatorApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0384EA6F1C3A8CE2AEC10515 /* PaintCalculatorApp.swift */; };
+		14B19690407C577F30637D88 /* PaintProject.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24E6AFC6ADF72A0E6F57C4D0 /* PaintProject.swift */; };
+		163AB5AD345C917632A5F6D6 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 80FC8BD5F29D0C58EAC541BD /* Assets.xcassets */; };
+		1E357C0EA729A1A74688156A /* ResultCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21E9B2816B8C3342D5786D4B /* ResultCard.swift */; };
+		3BBB861B658E5F38CFDCDD9E /* HapticManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEA367B7007CE62BAC2CCE4D /* HapticManager.swift */; };
+		492FF1AEE56927BDB7100CFD /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A81912AF27753AA7148B801 /* PaywallView.swift */; };
+		504F83D8B46AED094DCE3DC3 /* DesignSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = EAEB9B75A74E587BBC7DEE83 /* DesignSystem.swift */; };
+		83B15F112755F4B894F9A3E5 /* ProjectsListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57C0EC24B770CB6E1A29F5CC /* ProjectsListView.swift */; };
+		9070893666DF533FCCC1EE66 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F646E25E05F4CB61D928C231 /* SettingsView.swift */; };
+		95BC1B0D5C79D79AC71A7F54 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4054D221C649AC3918C8804A /* OnboardingView.swift */; };
+		9975108FF57708866C8BBE52 /* settings.local.json in Resources */ = {isa = PBXBuildFile; fileRef = DA3F62AF29C26C58296F3B6C /* settings.local.json */; };
+		9A0FDFBF73760745A92ED46E /* RoomVisualization.swift in Sources */ = {isa = PBXBuildFile; fileRef = A280A00B777C85EF19157838 /* RoomVisualization.swift */; };
+		9A551809537D59D7ABFEF7DC /* Products.storekit in Resources */ = {isa = PBXBuildFile; fileRef = 4E34174F3783DDDD2F10F5ED /* Products.storekit */; };
+		A2CCB91F9F98CB383C43A05C /* AppIconGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88DF5A3587358FD1E2EAE6D1 /* AppIconGenerator.swift */; };
+		BEC28E7DA6C67E43DB6DE627 /* AppConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E9F378EA0E70B45465F9800 /* AppConfig.swift */; };
+		C3B23F71D71D0F83AC4BCBBD /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B807F42C0ACB29BC06C7B4E /* ContentView.swift */; };
+		D627D3E9D01126F7D1C8D60C /* InputCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5413EC88EEA6B2BD6299E47E /* InputCard.swift */; };
+		E110CBEFA0771031123EBEE7 /* AppStoreSubmission.md in Resources */ = {isa = PBXBuildFile; fileRef = FD25260BE910C49FAA65802C /* AppStoreSubmission.md */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0384EA6F1C3A8CE2AEC10515 /* PaintCalculatorApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaintCalculatorApp.swift; sourceTree = "<group>"; };
+		21E9B2816B8C3342D5786D4B /* ResultCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResultCard.swift; sourceTree = "<group>"; };
+		24E6AFC6ADF72A0E6F57C4D0 /* PaintProject.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaintProject.swift; sourceTree = "<group>"; };
+		2E9F378EA0E70B45465F9800 /* AppConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConfig.swift; sourceTree = "<group>"; };
+		4054D221C649AC3918C8804A /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		4E34174F3783DDDD2F10F5ED /* Products.storekit */ = {isa = PBXFileReference; lastKnownFileType = text; path = Products.storekit; sourceTree = "<group>"; };
+		5413EC88EEA6B2BD6299E47E /* InputCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InputCard.swift; sourceTree = "<group>"; };
+		57C0EC24B770CB6E1A29F5CC /* ProjectsListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectsListView.swift; sourceTree = "<group>"; };
+		5B807F42C0ACB29BC06C7B4E /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		7A81912AF27753AA7148B801 /* PaywallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallView.swift; sourceTree = "<group>"; };
+		80FC8BD5F29D0C58EAC541BD /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		88DF5A3587358FD1E2EAE6D1 /* AppIconGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppIconGenerator.swift; sourceTree = "<group>"; };
+		A280A00B777C85EF19157838 /* RoomVisualization.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoomVisualization.swift; sourceTree = "<group>"; };
+		DA3F62AF29C26C58296F3B6C /* settings.local.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = settings.local.json; sourceTree = "<group>"; };
+		EAEB9B75A74E587BBC7DEE83 /* DesignSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignSystem.swift; sourceTree = "<group>"; };
+		EEA367B7007CE62BAC2CCE4D /* HapticManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticManager.swift; sourceTree = "<group>"; };
+		F646E25E05F4CB61D928C231 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		FD1646B67D1CFA8D2BC9BEB8 /* PaintCalculator.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PaintCalculator.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FD25260BE910C49FAA65802C /* AppStoreSubmission.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = AppStoreSubmission.md; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		16670E1EDD2F8F40BA07C463 /* .claude */ = {
+			isa = PBXGroup;
+			children = (
+				DA3F62AF29C26C58296F3B6C /* settings.local.json */,
+			);
+			path = .claude;
+			sourceTree = "<group>";
+		};
+		24F999EF40A50B0482C3604B /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				2E9F378EA0E70B45465F9800 /* AppConfig.swift */,
+				88DF5A3587358FD1E2EAE6D1 /* AppIconGenerator.swift */,
+				EEA367B7007CE62BAC2CCE4D /* HapticManager.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		47C5903C25C48A0BDC64EECA /* Design */ = {
+			isa = PBXGroup;
+			children = (
+				EAEB9B75A74E587BBC7DEE83 /* DesignSystem.swift */,
+			);
+			path = Design;
+			sourceTree = "<group>";
+		};
+		67099A171D7B12245BCC3F66 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				5413EC88EEA6B2BD6299E47E /* InputCard.swift */,
+				21E9B2816B8C3342D5786D4B /* ResultCard.swift */,
+				A280A00B777C85EF19157838 /* RoomVisualization.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		A8B2693FB29D2A2656EE16D2 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FD1646B67D1CFA8D2BC9BEB8 /* PaintCalculator.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		B1090BF4211E8ABB995DBDD7 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				24E6AFC6ADF72A0E6F57C4D0 /* PaintProject.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		B4046C2B811C6C9ED04BD643 /* PaintCalculator */ = {
+			isa = PBXGroup;
+			children = (
+				FD25260BE910C49FAA65802C /* AppStoreSubmission.md */,
+				80FC8BD5F29D0C58EAC541BD /* Assets.xcassets */,
+				0384EA6F1C3A8CE2AEC10515 /* PaintCalculatorApp.swift */,
+				4E34174F3783DDDD2F10F5ED /* Products.storekit */,
+			);
+			name = PaintCalculator;
+			path = .;
+			sourceTree = "<group>";
+		};
+		C30CF69DEC2BE5B23A4EFC73 = {
+			isa = PBXGroup;
+			children = (
+				16670E1EDD2F8F40BA07C463 /* .claude */,
+				67099A171D7B12245BCC3F66 /* Components */,
+				47C5903C25C48A0BDC64EECA /* Design */,
+				B1090BF4211E8ABB995DBDD7 /* Models */,
+				B4046C2B811C6C9ED04BD643 /* PaintCalculator */,
+				24F999EF40A50B0482C3604B /* Utilities */,
+				F980F72DA9473B3FE06DCE2C /* Views */,
+				A8B2693FB29D2A2656EE16D2 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		F980F72DA9473B3FE06DCE2C /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				5B807F42C0ACB29BC06C7B4E /* ContentView.swift */,
+				4054D221C649AC3918C8804A /* OnboardingView.swift */,
+				7A81912AF27753AA7148B801 /* PaywallView.swift */,
+				57C0EC24B770CB6E1A29F5CC /* ProjectsListView.swift */,
+				F646E25E05F4CB61D928C231 /* SettingsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		89EF1E412BECF503758C6C40 /* PaintCalculator */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C2037D01F1C6DF499C93FC02 /* Build configuration list for PBXNativeTarget "PaintCalculator" */;
+			buildPhases = (
+				496FA62E4FE11BB037342B11 /* Sources */,
+				9D07487123E0007C2B8157EB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PaintCalculator;
+			packageProductDependencies = (
+			);
+			productName = PaintCalculator;
+			productReference = FD1646B67D1CFA8D2BC9BEB8 /* PaintCalculator.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		CF95CA0B3C89CA6CAB3EFE18 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					89EF1E412BECF503758C6C40 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 5DDD4E8A4D7D80224BFD1800 /* Build configuration list for PBXProject "PaintCalculator" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = C30CF69DEC2BE5B23A4EFC73;
+			minimizedProjectReferenceProxies = 1;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				89EF1E412BECF503758C6C40 /* PaintCalculator */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		9D07487123E0007C2B8157EB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E110CBEFA0771031123EBEE7 /* AppStoreSubmission.md in Resources */,
+				163AB5AD345C917632A5F6D6 /* Assets.xcassets in Resources */,
+				9A551809537D59D7ABFEF7DC /* Products.storekit in Resources */,
+				9975108FF57708866C8BBE52 /* settings.local.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		496FA62E4FE11BB037342B11 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BEC28E7DA6C67E43DB6DE627 /* AppConfig.swift in Sources */,
+				A2CCB91F9F98CB383C43A05C /* AppIconGenerator.swift in Sources */,
+				C3B23F71D71D0F83AC4BCBBD /* ContentView.swift in Sources */,
+				504F83D8B46AED094DCE3DC3 /* DesignSystem.swift in Sources */,
+				3BBB861B658E5F38CFDCDD9E /* HapticManager.swift in Sources */,
+				D627D3E9D01126F7D1C8D60C /* InputCard.swift in Sources */,
+				95BC1B0D5C79D79AC71A7F54 /* OnboardingView.swift in Sources */,
+				043FD398356B11F2B2A19F08 /* PaintCalculatorApp.swift in Sources */,
+				14B19690407C577F30637D88 /* PaintProject.swift in Sources */,
+				492FF1AEE56927BDB7100CFD /* PaywallView.swift in Sources */,
+				83B15F112755F4B894F9A3E5 /* ProjectsListView.swift in Sources */,
+				1E357C0EA729A1A74688156A /* ResultCard.swift in Sources */,
+				9A0FDFBF73760745A92ED46E /* RoomVisualization.swift in Sources */,
+				9070893666DF533FCCC1EE66 /* SettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		047F00BA7E2645B22E0560A7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		428D1DAAF4D23B6F1771D200 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = S254H9MA9X;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_GENERATION_MODE = GeneratedFile;
+				INFOPLIST_KEY_CFBundleDisplayName = "Paint Calculator";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ryankim.paintcalculator;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		6B08A3AAC20853631A2CB835 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = S254H9MA9X;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_GENERATION_MODE = GeneratedFile;
+				INFOPLIST_KEY_CFBundleDisplayName = "Paint Calculator";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ryankim.paintcalculator;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		82F89DED210B0562BDB1B6FA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		5DDD4E8A4D7D80224BFD1800 /* Build configuration list for PBXProject "PaintCalculator" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				82F89DED210B0562BDB1B6FA /* Debug */,
+				047F00BA7E2645B22E0560A7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C2037D01F1C6DF499C93FC02 /* Build configuration list for PBXNativeTarget "PaintCalculator" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				428D1DAAF4D23B6F1771D200 /* Debug */,
+				6B08A3AAC20853631A2CB835 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = CF95CA0B3C89CA6CAB3EFE18 /* Project object */;
+}
